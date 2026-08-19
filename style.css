@@ -1,0 +1,107 @@
+body {
+  margin: 0 auto;
+}
+
+header {
+  background-color: #0d47a1;
+  color: white;
+}
+
+nav {
+  display: flex;
+  /* background-color: green; */
+  justify-content: space-between;
+  padding: 0px 20px;
+}
+
+nav li:hover {
+  background-color: red;
+}
+
+main .kanan:hover {
+  background-color: black;
+}
+
+ul {
+  margin: 0px;
+  display: flex;
+  align-items: center;
+}
+
+nav > ul li {
+  display: inline;
+  list-style: none;
+  padding: 5px 20px;
+  margin: 0px 10px;
+  background-color: #2196f3;
+  border-radius: 5px;
+  border: 1px solid white;
+  font-size: large;
+}
+
+main {
+  display: flex;
+  background-color: #e3f2fd;
+}
+
+.kiri {
+  /* flex-grow: 2; */
+  width: 65%;
+  height: 400px;
+  /* background-color: blueviolet; */
+  padding: 10px 20px;
+}
+
+.kanan {
+  width: 35%;
+  /* flex-grow: 1; */
+  /* background-color: green; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kanan img {
+  width: 100%;
+  height: 150px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#area-card {
+  display: flex;
+  justify-content: space-evenly;
+  /* background-color: gray; */
+}
+
+.card {
+  height: 400px;
+  width: 300px;
+  background-color: beige;
+  padding: 5px 10px;
+  margin: 0 10px;
+}
+
+.profile {
+  margin: 10px 20px;
+  width: 300px;
+  height: 300px;
+  /* border-radius: 10px; */
+  /* border: 2px solid black; */
+}
+
+.profile img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
